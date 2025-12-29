@@ -1,0 +1,41 @@
+[
+    {
+        "id": "u1",
+        "name": "Aditya Ekhande",
+        "title": "Senior UX Designer",
+        "company": "Creative Solutions",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Man",
+        "bio": "Passionate about creating intuitive user experiences.",
+        "skills": [
+            "Figma",
+            "React",
+            "User Research"
+        ]
+    },
+    {
+        "id": "u2",
+        "name": "David Chen",
+        "title": "Full Stack Developer",
+        "company": "TechFlow Inc.",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=David",
+        "bio": "Building scalable web applications.",
+        "skills": [
+            "Node.js",
+            "React",
+            "PostgreSQL"
+        ]
+    },
+    {
+        "id": "u3",
+        "name": "Emily Davis",
+        "title": "Product Manager",
+        "company": "InnovateNow",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Emily",
+        "bio": "Bridging the gap between business and technology.",
+        "skills": [
+            "Agile",
+            "Strategy",
+            "Roadmapping"
+        ]
+    }
+]

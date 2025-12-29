@@ -1,0 +1,27 @@
+[
+    {
+        "id": "r1",
+        "fromUserId": "u3",
+        "toUserId": "u1",
+        "content": "Sarah is an exceptional designer who always puts the user first. Her ability to translate complex requirements into elegant interfaces is unmatched.",
+        "relation": "Manager",
+        "date": "2023-10-15",
+        "tags": [
+            "Design",
+            "Leadership",
+            "Creativity"
+        ]
+    },
+    {
+        "id": "r2",
+        "fromUserId": "u1",
+        "toUserId": "u2",
+        "content": "David is a reliable developer who writes clean, maintainable code. He was key to our project's success.",
+        "relation": "Colleague",
+        "date": "2023-11-02",
+        "tags": [
+            "Development",
+            "Teamwork"
+        ]
+    }
+]

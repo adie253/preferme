@@ -1,0 +1,34 @@
+[
+    {
+        "id": "j1",
+        "title": "Senior Frontend Engineer",
+        "company": "TechFlow Inc.",
+        "location": "Remote",
+        "type": "Full-time",
+        "salaryRange": "$120k - $150k",
+        "description": "We are looking for an experienced Frontend Engineer to lead our UI development.",
+        "requirements": [
+            "5+ years React",
+            "TypeScript",
+            "Tailwind CSS"
+        ],
+        "postedBy": "u2",
+        "datePosted": "2023-12-01"
+    },
+    {
+        "id": "j2",
+        "title": "Product Designer",
+        "company": "Creative Solutions",
+        "location": "New York, NY",
+        "type": "Contract",
+        "salaryRange": "$80k - $100k",
+        "description": "Join our creative team to design world-class products.",
+        "requirements": [
+            "Figma mastery",
+            "Prototyping",
+            "Visual Design"
+        ],
+        "postedBy": "u1",
+        "datePosted": "2023-12-05"
+    }
+]
